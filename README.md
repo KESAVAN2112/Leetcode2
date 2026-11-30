@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/KESAVAN2112/Leetcode2/tree/master/1051-height-checker) |
 | [1254-number-of-closed-islands](https://github.com/KESAVAN2112/Leetcode2/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KESAVAN2112/Leetcode2/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/KESAVAN2112/Leetcode2/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KESAVAN2112/Leetcode2/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/KESAVAN2112/Leetcode2/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/KESAVAN2112/Leetcode2/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/KESAVAN2112/Leetcode2/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/KESAVAN2112/Leetcode2/tree/master/0205-isomorphic-strings) |
 | [1002-find-common-characters](https://github.com/KESAVAN2112/Leetcode2/tree/master/1002-find-common-characters) |
+| [1357-apply-discount-every-n-orders](https://github.com/KESAVAN2112/Leetcode2/tree/master/1357-apply-discount-every-n-orders) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KESAVAN2112/Leetcode2/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/KESAVAN2112/Leetcode2/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/KESAVAN2112/Leetcode2/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/KESAVAN2112/Leetcode2/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/KESAVAN2112/Leetcode2/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
