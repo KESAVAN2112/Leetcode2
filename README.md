@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/KESAVAN2112/Leetcode2/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/KESAVAN2112/Leetcode2/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/KESAVAN2112/Leetcode2/tree/master/0342-power-of-four) |
+| [0412-fizz-buzz](https://github.com/KESAVAN2112/Leetcode2/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KESAVAN2112/Leetcode2/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/KESAVAN2112/Leetcode2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/KESAVAN2112/Leetcode2/tree/master/0836-rectangle-overlap) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/KESAVAN2112/Leetcode2/tree/master/0067-add-binary) |
 | [0205-isomorphic-strings](https://github.com/KESAVAN2112/Leetcode2/tree/master/0205-isomorphic-strings) |
 | [0301-remove-invalid-parentheses](https://github.com/KESAVAN2112/Leetcode2/tree/master/0301-remove-invalid-parentheses) |
+| [0412-fizz-buzz](https://github.com/KESAVAN2112/Leetcode2/tree/master/0412-fizz-buzz) |
 | [0678-valid-parenthesis-string](https://github.com/KESAVAN2112/Leetcode2/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/KESAVAN2112/Leetcode2/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1002-find-common-characters](https://github.com/KESAVAN2112/Leetcode2/tree/master/1002-find-common-characters) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/KESAVAN2112/Leetcode2/tree/master/0067-add-binary) |
+| [0412-fizz-buzz](https://github.com/KESAVAN2112/Leetcode2/tree/master/0412-fizz-buzz) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/KESAVAN2112/Leetcode2/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/KESAVAN2112/Leetcode2/tree/master/2295-replace-elements-in-an-array) |
 ## Trie
